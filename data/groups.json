@@ -1,5 +1,24 @@
 [
   {
+    "id": "us-h1b-o1-extraordinary-ability-visa-guild-discord-25",
+    "title": "Next.js Developers Discord",
+    "platform": "Discord",
+    "category": "Frontend Engineering",
+    "memberCount": "120,000+ members",
+    "description": "Official community Discord for Vercel Next.js developers, Server Components, and App Router architectures.",
+    "joinUrl": "https://discord.gg/nextjs",
+    "tags": [
+      "nextjs",
+      "react",
+      "frontend",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "us-h1b-o1-extraordinary-ability-visa-guild-discord-24",
     "title": "Devcord Web Developers",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "us-h1b-o1-extraordinary-ability-visa-guild-discord-25",
-    "title": "Next.js Developers Discord",
-    "platform": "Discord",
-    "category": "Frontend Engineering",
-    "memberCount": "120,000+ members",
-    "description": "Official community Discord for Vercel Next.js developers, Server Components, and App Router architectures.",
-    "joinUrl": "https://discord.gg/nextjs",
-    "tags": [
-      "nextjs",
-      "react",
-      "frontend",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "us-h1b-o1-extraordinary-ability-visa-guild-discord-26",
